@@ -1,6 +1,6 @@
 # Annotate - Screen Annotate
 
-![Screen Annotate](./docs/Screen_Annotate_demo_small.gif)
+![Screen Annotate](https://img.youtube.com/vi/yq9Pr82ZJa0/maxresdefault.jpg)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=yq9Pr82ZJa0)
 
