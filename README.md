@@ -12,6 +12,7 @@ There are many screen annotation or drawing tools available, but those work with
 
 This application was made for simplicity. Toggle F8 to show or hide it, hold Alt or Shift and move the mouse to draw or erase, and hold a letter from A to Z and move the mouse to draw in a favorite color, while keeping the native feel on desktop and simplicity for cross-platforms including mobile friendly.
 
+For the install guide, see  [Installation](#Installation)
 For the full list, see [Keyboard Shortcuts](#keyboard-shortcuts).
 
 ## How it works
@@ -45,19 +46,19 @@ Open Screen Annotate once and leave it running. F8 does the rest.
 
 ## Supported Platforms
 
-- **Web:** - Drawing, erase, colors, undo, clear, paste. No layer over the screen, no global keys.
-- **Mobile:** - Same as Web, plus install and a touch toolbar. No global keys.
-- **Linux:** - Full app. On Wayland, F8 needs GNOME or gsettings, so use the deb.
-- **macOS:** - Full app, dmg and zip. The toggle helper joins login items. x64 only.
-- **Windows:** - Full app, installer and portable exe. F8 binds directly.
+- **Web:** Drawing, erase, colors, undo, clear, paste. No layer over the screen, no global keys.
+- **Mobile:** Same as Web, plus install and a touch toolbar. No global keys.
+- **Linux:** Full app. On Wayland, F8 needs GNOME or gsettings, so use the deb.
+- **macOS:** Full app, DMG, and ZIP. The toggle helper joins login items. x64 only.
+- **Windows:** Full app, installer, and portable exe. F8 binds directly.
 
 ## Installation
 
 ### Prerequisites
 
 - **Web:** - Any current browser with Canvas 2D and Pointer Events. Nothing to install.
-- **Mobile:** - Mobile browsers show an install prompt. On iOS use Share, then Add to Home Screen. No global keys in a browser.
-- **Linux:** - A desktop on X11 or Wayland. On Wayland the F8 binding needs GNOME or a desktop with gsettings. The .deb installs to /opt/Screen Annotate and links /usr/bin/annotate.
+- **Mobile:** Mobile browsers show an install prompt. On iOS, use Share, then Add to Home Screen. No global keys in a browser.
+- **Linux:** - A desktop on X11 or Wayland. On Wayland, the F8 binding needs GNOME or a desktop with gsettings. The .deb installs to /opt/Screen Annotate and links /usr/bin/annotate.
 - **macOS:** - A macOS release the bundled Electron supports. The toggle helper is added to the login items on first run.
 - **Windows:** - Windows 10 or newer.
 
