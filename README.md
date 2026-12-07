@@ -2,6 +2,8 @@
 
 ![Banner](./assets/banner.png)
 
+[![Watch the demo](https://img.youtube.com/vi/yq9Pr82ZJa0/maxresdefault.jpg)](https://www.youtube.com/watch?v=yq9Pr82ZJa0)
+
 The Annotate application is a screen annotation tool that allows users to draw directly over their screen without changing the content. It supports native desktop overlays on Linux, macOS, and Windows, with web and mobile versions without native overlay window support.
 
 ## Why this exists
